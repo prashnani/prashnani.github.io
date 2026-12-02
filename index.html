@@ -14,6 +14,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <title>Ekta Prashnani</title>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://prashnani.github.io/">
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="indexfiles/profile.jpg">
@@ -712,6 +713,8 @@
       <div class="news-scroll-wrap">
       <div class="news-scroll" id="news-scroll-panel" tabindex="0" role="region" aria-label="News entries">
       <ul class="news-list">
+        <li><time datetime="2026-09">Sep 2026</time><span>Our work on <a href="https://nvidia.github.io/Spatial-IQ/">Spatial IQ</a>, a benchmark to reveal spatial reasoning capabilities of LLMs, VLMs, and VLAs / WAMs is accepted to NeurIPS 2026!</span></li>
+        <li><time datetime="2026-06">Jun 2026</time><span>Outstanding Reviewer award at CVPR 2026!</span></li>
         <li><time datetime="2026-04">Apr 2026</time><span>Now live: the <a href="https://build.nvidia.com/nvidia/synthetic-video-detector">NVIDIA Synthetic Video Detector</a>, an AI-powered microservice built to help media platforms and forensic teams identify synthetic video content at scale.<br>Give it a go <a href="https://build.nvidia.com/nvidia/synthetic-video-detector">here</a>.</span></li>
         <li><time datetime="2025-12">Dec 2025</time><span>Two papers at NeurIPS 2025 with NVIDIA colleagues and academic collaborators: <a href="https://arxiv.org/abs/2506.16802">Seeing What Matters</a> (generalizable AI-video detection) and <a href="https://arxiv.org/abs/2510.03548">Unmasking Puppeteers</a> (against puppeteering in AI videoconferencing).</span></li>
         <li><time datetime="2025-08">Aug 2025</time><span>Preprint <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12363937/">&ldquo;Fluctuation structure predicts genome-wide perturbation outcomes&rdquo;</a> (CIPHER) on Research Square, with <a href="https://www.goyallab.org/team">the Goyal Lab</a> at Northwestern University (<a href="https://github.com/GoyalLab/CIPHER">code</a>).</span></li>
@@ -720,6 +723,8 @@
         <li><time datetime="2023-09">Sep 2023</time><span>Avatar Fingerprinting -- the pioneering work on verifying authorized use of synthetic talking-head videos -- is now available on <a href="https://arxiv.org/abs/2305.03713">arXiv</a>.</span></li>
         <li><time datetime="2022-04">Apr 2022</time><span>Joined NVIDIA Research (Human Performance and Experience) as a Research Scientist.</span></li>
         <li><time datetime="2022-03">Mar 2022</time><span>Graduated with my Ph.D. in Electrical &amp; Computer Engineering at UC Santa Barbara, where my research focus was on computer vision for media quality and authenticity. Dissertation: <em>Data-driven Methods for Evaluating the Perceptual Quality and Authenticity of Visual Media</em>.</span></li>
+        <li><time datetime="2021-06">Jun 2021</time><span>Recipient of the Dissertation Fellowship by the ECE department at UC Santa Barbara.</span></li>
+        <li><time datetime="2018-05">May 2018</time><span>Outstanding Teaching Assistant award by the ECE department at UC Santa Barbara!</span></li>
       </ul>
       </div>
       <button type="button" class="news-scroll-toggle" id="news-scroll-toggle" hidden aria-expanded="false" aria-controls="news-scroll-panel">
@@ -730,6 +735,30 @@
 
     <section class="publications" aria-labelledby="pubs-heading">
       <h2 id="pubs-heading">Publications</h2>
+      <details class="pub">
+        <summary class="pub-summary">
+          <div class="pub-thumb-wrap">
+            <img class="pub-thumb" src="https://reading.7t5s96ttt2.workers.dev/img/site%2Fpub-spatial-iq-deconstructing-spatial-intelligence-v-1795656351530.jpg" width="128" height="128" alt="" loading="lazy" decoding="async">
+          </div>
+          <div class="pub-summary-main">
+            <h3>Spatial-IQ: Deconstructing Spatial Intelligence via Hierarchical Capability Tests</h3>
+            <p class="venue">Advances in Neural Information Processing Systems, 2026</p>
+          </div>
+          <span class="pub-chevron" aria-hidden="true">›</span>
+        </summary>
+        <div class="pub-body">
+          <p class="authors">Patrick Rim, Tom Long, <strong>Ekta Prashnani</strong>, Ruth Rosenholtz, Ben Boudaoud, Peter Xenopoulos, Alex Wong, Joohwan Kim, Jae-Hyun Jung</p>
+          <p class="abstract">Multimodal large language models (MLLMs) excel at visual interpretation but fail on spatial reasoning tasks that humans solve reliably. We introduce Spatial-IQ, a hierarchical diagnostic framework that decomposes object counting in stacked 3D structures into 9 perceptual and cognitive sub-tasks organized by the developmental stages of human spatial cognition, with mental rotation as an additional target probe.</p>
+          <div class="links">
+            <a href="https://arxiv.org/abs/2607.22864" target="_blank" rel="noopener">Paper</a>
+            <a href="https://nvidia.github.io/Spatial-IQ/" target="_blank" rel="noopener">Project page</a>
+          </div>
+          <figure>
+            <img src="https://reading.7t5s96ttt2.workers.dev/img/site%2Fpub-spatial-iq-deconstructing-spatial-intelligence-v-1795656351530.jpg" alt="Teaser: Spatial-IQ: Deconstructing Spatial Intelligence via Hierarchical Capability Tests" loading="lazy">
+          </figure>
+        </div>
+      </details>
+
       <details class="pub">
         <summary class="pub-summary">
           <div class="pub-thumb-wrap">
@@ -745,12 +774,12 @@
           <p class="authors">Riccardo Corvi, Davide Cozzolino, <strong>Ekta Prashnani</strong>, Shalini De Mello, Koki Nagano, Luisa Verdoliva</p>
           <p class="abstract">This work improves the generalization of synthetic video detectors by training them to focus on intrinsic low-level artifacts shared across generative models, rather than model-specific semantic flaws. Using a forensic-oriented augmentation strategy based on wavelet decomposition, the method achieves strong cross-model detection performance even when trained on videos from only a single generator.</p>
           <div class="links">
-            <a href="https://arxiv.org/abs/2506.16802">Paper</a>
-            <a href="https://grip-unina.github.io/WaveRep-SyntheticVideoDetection/">Project page</a>
-            <a href="https://github.com/grip-unina/WaveRep-SyntheticVideoDetection">Code</a>
+            <a href="https://arxiv.org/abs/2506.16802" target="_blank" rel="noopener">Paper</a>
+            <a href="https://grip-unina.github.io/WaveRep-SyntheticVideoDetection/" target="_blank" rel="noopener">Project page</a>
+            <a href="https://github.com/grip-unina/WaveRep-SyntheticVideoDetection" target="_blank" rel="noopener">Code</a>
           </div>
           <figure>
-            <img class="pub-teaser--narrow" src="indexfiles/SynVidDet-intro.jpg" alt="Teaser: Seeing What Matters" loading="lazy" width="800" height="366">
+            <img class="pub-teaser--narrow" src="indexfiles/SynVidDet-intro.jpg" alt="Teaser: Seeing What Matters: Generalizable AI-generated Video Detection with Forensic-Oriented Augmentation" loading="lazy" width="800" height="366">
           </figure>
         </div>
       </details>
@@ -770,10 +799,10 @@
           <p class="authors">Danial Samadi Vahdati, Tai Duc Nguyen, <strong>Ekta Prashnani</strong>, Koki Nagano, David Luebke, Orazio Gallo, Matthew Stamm</p>
           <p class="abstract">This work addresses real-time puppeteering attacks in AI-based talking-head videoconferencing by detecting identity swaps directly from the transmitted pose-expression latent, without relying on reconstructed video. It introduces a pose-conditioned contrastive encoder that isolates persistent biometric cues from the latent, enabling accurate, real-time detection and strong generalization across models and out-of-distribution scenarios.</p>
           <div class="links">
-            <a href="https://arxiv.org/abs/2510.03548">Paper</a>
+            <a href="https://arxiv.org/abs/2510.03548" target="_blank" rel="noopener">Paper</a>
           </div>
           <figure>
-            <img class="pub-teaser--narrow" src="indexfiles/ebl-intro.jpg" alt="Teaser: Unmasking Puppeteers" loading="lazy" width="800" height="623">
+            <img class="pub-teaser--narrow" src="indexfiles/ebl-intro.jpg" alt="Teaser: Unmasking Puppeteers: Leveraging Biometric Leakage to Disarm Impersonation in AI-based Videoconferencing" loading="lazy" width="800" height="623">
           </figure>
         </div>
       </details>
@@ -793,11 +822,11 @@
           <p class="authors">Benjamin Kuznets-Speck, Leon Schwartz, Hanxiao Sun, Madeline E. Melzer, Nitu Kumari, Benjamin Haley, <strong>Ekta Prashnani</strong>, Suriyanarayanan Vaikuntanathan, Yogesh Goyal</p>
           <p class="abstract">CIPHER predicts transcriptome-wide effects of single-cell perturbations by using gene co-fluctuation patterns in unperturbed cells, showing that baseline covariance structure contains substantial information about how cells respond to the genetic perturbation. Across large-scale datasets, it accurately recovers single and double perturbation responses, outperforms standard differential expression methods, and offers an interpretable, theory-grounded framework for functional genomics.</p>
           <div class="links">
-            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12363937/">Full text (PMC)</a>
-            <a href="https://github.com/GoyalLab/CIPHER">Code</a>
+            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12363937/" target="_blank" rel="noopener">Full text (PMC)</a>
+            <a href="https://github.com/GoyalLab/CIPHER" target="_blank" rel="noopener">Code</a>
           </div>
           <figure>
-            <img class="pub-teaser--narrow pub-teaser--cipher" src="indexfiles/cipher-intro.jpg" alt="Teaser: CIPHER" loading="lazy" width="800" height="757">
+            <img class="pub-teaser--narrow pub-teaser--cipher" src="indexfiles/cipher-intro.jpg" alt="Teaser: Fluctuation structure predicts genome-wide perturbation outcomes" loading="lazy" width="800" height="757">
           </figure>
         </div>
       </details>
@@ -817,13 +846,13 @@
           <p class="authors"><strong>Ekta Prashnani</strong>, Koki Nagano, Shalini De Mello, David Luebke, Orazio Gallo</p>
           <p class="abstract">This work introduces avatar fingerprinting, a method for verifying whether a synthetic talking avatar is using someone’s identity without consent by identifying the person driving its expressions rather than the facial appearance being shown. It also presents the large-scale NVFAIR dataset for the task and demonstrates strong performance, including generalization to previously unseen avatar generation models.</p>
           <div class="links">
-            <a href="https://arxiv.org/abs/2305.03713">Paper</a>
-            <a href="https://research.nvidia.com/labs/nxp/avatar-fingerprinting/">Project</a>
-            <a href="https://research.nvidia.com/labs/nxp/nvfair/">NVFAIR dataset</a>
-            <a href="https://youtu.be/mjuQqwDOyQE">Summary video</a>
+            <a href="https://arxiv.org/abs/2305.03713" target="_blank" rel="noopener">Paper</a>
+            <a href="https://research.nvidia.com/labs/nxp/avatar-fingerprinting/" target="_blank" rel="noopener">Project</a>
+            <a href="https://research.nvidia.com/labs/nxp/nvfair/" target="_blank" rel="noopener">NVFAIR dataset</a>
+            <a href="https://youtu.be/mjuQqwDOyQE" target="_blank" rel="noopener">Summary video</a>
           </div>
           <figure>
-            <img class="pub-teaser--narrow" src="indexfiles/avatar-fingerprinting-teaser.jpg" alt="Teaser: Avatar Fingerprinting" loading="lazy" width="800" height="450">
+            <img class="pub-teaser--narrow" src="indexfiles/avatar-fingerprinting-teaser.jpg" alt="Teaser: Avatar Fingerprinting for Authorized Use of Synthetic Talking-Head Videos" loading="lazy" width="800" height="450">
           </figure>
         </div>
       </details>
@@ -843,10 +872,10 @@
           <p class="authors"><strong>Ekta Prashnani</strong>, Michael Goebel, B. S. Manjunath</p>
           <p class="abstract">PhaseForensics detects DeepFake videos by modeling facial temporal dynamics through a phase-based motion representation, which is more robust than conventional pixel- or landmark-based temporal features. By leveraging temporal phase variations in band-pass facial components, it achieves stronger cross-dataset generalization, improved robustness to distortions and adversarial attacks, and state-of-the-art performance on challenging benchmarks like CelebDFv2.</p>
           <div class="links">
-            <a href="https://arxiv.org/abs/2211.09363">Paper</a>
+            <a href="https://arxiv.org/abs/2211.09363" target="_blank" rel="noopener">Paper</a>
           </div>
           <figure>
-            <img src="indexfiles/phase-forensics-teaser.jpg" alt="Teaser: PhaseForensics" loading="lazy" width="800" height="450">
+            <img src="indexfiles/phase-forensics-teaser.jpg" alt="Teaser: Generalizable Deepfake Detection with Phase-Based Motion Analysis" loading="lazy" width="800" height="450">
           </figure>
         </div>
       </details>
@@ -866,12 +895,12 @@
           <p class="authors">Satish Kumar, ASM Iftekhar, <strong>Ekta Prashnani</strong>, B. S. Manjunath</p>
           <p class="abstract">LOCL tackles compositional zero-shot learning in realistic, cluttered scenes by using a modular, weakly supervised approach to localize both objects and their attributes before classifying their composition. This localization-driven design substantially improves generalization to unseen object-attribute pairings and boosts performance over prior methods on challenging datasets.</p>
           <div class="links">
-            <a href="https://arxiv.org/abs/2210.03780">Paper</a>
-            <a href="https://bmvc2022.mpi-inf.mpg.de/37/">BMVC proceedings</a>
-            <a href="https://github.com/satish1901/LOCL-Learning-Object-Attribute-Composition-using-Localization">Code</a>
+            <a href="https://arxiv.org/abs/2210.03780" target="_blank" rel="noopener">Paper</a>
+            <a href="https://bmvc2022.mpi-inf.mpg.de/37/" target="_blank" rel="noopener">BMVC proceedings</a>
+            <a href="https://github.com/satish1901/LOCL-Learning-Object-Attribute-Composition-using-Localization" target="_blank" rel="noopener">Code</a>
           </div>
           <figure>
-            <img src="indexfiles/LOCL-intro.jpg" alt="Teaser: LOCL" loading="lazy" width="800" height="366">
+            <img src="indexfiles/LOCL-intro.jpg" alt="Teaser: LOCL: Learning Object-Attribute Composition using Localization" loading="lazy" width="800" height="366">
           </figure>
         </div>
       </details>
@@ -891,11 +920,11 @@
           <p class="authors"><strong>Ekta Prashnani</strong>, Orazio Gallo, Joohwan Kim, Josef Spjut, Pradeep Sen, Iuri Frosio</p>
           <p class="abstract">This work improves video saliency prediction by introducing a noise-aware training framework that accounts for frame-specific uncertainty in gaze-derived saliency maps, helping prevent overfitting to noisy supervision. It is particularly effective when observer data is limited, and is supported by a new video game saliency dataset with rich temporal structure and multiple gaze attractors per frame.</p>
           <div class="links">
-            <a href="https://arxiv.org/abs/2104.08038">Paper</a>
-            <a href="https://youtu.be/KU4KTlKbH54">Summary video</a>
+            <a href="https://arxiv.org/abs/2104.08038" target="_blank" rel="noopener">Paper</a>
+            <a href="https://youtu.be/KU4KTlKbH54" target="_blank" rel="noopener">Summary video</a>
           </div>
           <figure>
-            <img src="indexfiles/NAT-overview.jpg" alt="Overview: noise-aware video saliency" loading="lazy" width="800" height="450">
+            <img src="indexfiles/NAT-overview.jpg" alt="Teaser: Noise-Aware Video Saliency Prediction" loading="lazy" width="800" height="450">
           </figure>
         </div>
       </details>
@@ -916,14 +945,14 @@
           <p class="footnote">* Joint first authors</p>
           <p class="abstract">PieAPP is a learning-based perceptual image quality metric that predicts visual differences in a way that closely matches human judgment, without requiring humans to assign explicit error scores. It is trained instead on large-scale pairwise human preferences between distorted images and significantly outperforms prior methods, while also generalizing well to unseen distortions.</p>
           <div class="links">
-            <a href="http://civc.ucsb.edu/graphics/Papers/CVPR2018_PieAPP/">Project page</a>
-            <a href="https://arxiv.org/abs/1806.02067v1">Paper</a>
-            <a href="https://prashnani.github.io/indexfiles/Prashnani_CVPR_2018_PieAPP_poster.pdf">Poster</a>
-            <a href="https://github.com/prashnani/PerceptualImageError">Code</a>
-            <a href="https://github.com/prashnani/PerceptualImageError/blob/master/dataset/dataset_README.md">Dataset</a>
+            <a href="http://civc.ucsb.edu/graphics/Papers/CVPR2018_PieAPP/" target="_blank" rel="noopener">Project page</a>
+            <a href="https://arxiv.org/abs/1806.02067v1" target="_blank" rel="noopener">Paper</a>
+            <a href="https://prashnani.github.io/indexfiles/Prashnani_CVPR_2018_PieAPP_poster.pdf" target="_blank" rel="noopener">Poster</a>
+            <a href="https://github.com/prashnani/PerceptualImageError" target="_blank" rel="noopener">Code</a>
+            <a href="https://github.com/prashnani/PerceptualImageError/blob/master/dataset/dataset_README.md" target="_blank" rel="noopener">Dataset</a>
           </div>
           <figure>
-            <img src="indexfiles/teaser_PieAPPv0.1.jpg" alt="Teaser: PieAPP" loading="lazy" width="800" height="450">
+            <img src="indexfiles/teaser_PieAPPv0.1.jpg" alt="Teaser: PieAPP: Perceptual Image-Error Assessment through Pairwise Preference" loading="lazy" width="800" height="450">
           </figure>
         </div>
       </details>
@@ -947,7 +976,7 @@
             <a href="https://youtu.be/qaItuwdh1Rw" target="_blank" rel="noopener">Video results</a>
           </div>
           <figure>
-            <img src="indexfiles/animation-intro.jpg" alt="Teaser: Phase-based image animation" loading="lazy" width="800" height="259">
+            <img src="indexfiles/animation-intro.jpg" alt="Teaser: A Phase-Based Approach for Animating Images Using Video Examples" loading="lazy" width="800" height="259">
           </figure>
         </div>
       </details>
